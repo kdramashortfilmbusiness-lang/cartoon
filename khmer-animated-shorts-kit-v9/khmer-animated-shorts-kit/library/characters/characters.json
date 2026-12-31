@@ -1,0 +1,282 @@
+[
+  {
+    "id": "goldman",
+    "role": "Store owner / inventor hero",
+    "age": "adult man",
+    "costume": "fedora, round glasses, navy suit, apron, red tie",
+    "shape": "proud dumpling-shaped ball head",
+    "code": "code/engine/chars/charparts.ts → LOOKS['goldman'], SHAPES['goldman']",
+    "khmer_adaptation": {
+      "role": "ម្ចាស់តូប/អ្នកបង្កើតគំនិត",
+      "everyday_costume": "អាវកប្បាសដៃខ្លី, សំពត់ឬខោពណ៌ចាស់, ក្រមាពាក់ស្មា; រក្សាវ៉ែនតា និងក្បាល dumpling ដើម",
+      "signature_prop": "ក្រមា និងសៀវភៅកត់ត្រា",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "woman",
+    "role": "Shopper",
+    "age": "adult woman",
+    "costume": "teal cloche hat, orange dress with cream dots",
+    "shape": "round egg head, pert hat",
+    "code": "code/engine/chars/charparts.ts → LOOKS['woman'], SHAPES['woman']",
+    "khmer_adaptation": {
+      "role": "ស្ត្រីទៅផ្សារ",
+      "everyday_costume": "អាវខ្មែរសាមញ្ញជាមួយសំពត់ហូល ឬសំពត់ប្រចាំថ្ងៃ; រក្សាក្បាលរាងពងក្រពើ",
+      "signature_prop": "កន្ត្រកដើរផ្សារ",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "man",
+    "role": "Strong worker",
+    "age": "adult man",
+    "costume": "grey flat cap, cream shirt, blue overalls, big arms, mustache",
+    "shape": "square ball head, wide",
+    "code": "code/engine/chars/charparts.ts → LOOKS['man'], SHAPES['man']",
+    "khmer_adaptation": {
+      "role": "កម្មកររឹងមាំ",
+      "everyday_costume": "អាវការងារ ខោធន់ និងក្រមាចងចង្កេះដោយសុវត្ថិភាព",
+      "signature_prop": "ឧបករណ៍ ឬកន្ត្រក",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "grandma",
+    "role": "Grandma",
+    "age": "elderly woman",
+    "costume": "white bun, glasses, purple dress with lace",
+    "shape": "soft pear, a bit smaller",
+    "code": "code/engine/chars/charparts.ts → LOOKS['grandma'], SHAPES['grandma']",
+    "khmer_adaptation": {
+      "role": "យាយក្នុងសហគមន៍",
+      "everyday_costume": "អាវសមរម្យ សំពត់ប្រចាំថ្ងៃ សក់មូល និងក្រមាស្រាលតាម scene",
+      "signature_prop": "កន្ត្រកអាហារ និងវ៉ែនតា",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "youngman",
+    "role": "Young man",
+    "age": "young man",
+    "costume": "straw boater, slick hair, mustard vest, navy trousers",
+    "shape": "ball head, rakish hat",
+    "code": "code/engine/chars/charparts.ts → LOOKS['youngman'], SHAPES['youngman']",
+    "khmer_adaptation": {
+      "role": "យុវជន",
+      "everyday_costume": "អាវយឺត/អាវកប្បាសទំនើប ខោវែង ក្រមាពាក់កជាជម្រើស",
+      "signature_prop": "ទូរស័ព្ទ ឬមួកសុវត្ថិភាព",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "youngwoman",
+    "role": "Young woman",
+    "age": "young woman",
+    "costume": "wavy blond hair, teal dress with light dots",
+    "shape": "round egg",
+    "code": "code/engine/chars/charparts.ts → LOOKS['youngwoman'], SHAPES['youngwoman']",
+    "khmer_adaptation": {
+      "role": "យុវតី",
+      "everyday_costume": "អាវទំនើបសមរម្យជាមួយសំពត់; ឈុតសូត្រសម្រាប់ពិធីបុណ្យប៉ុណ្ណោះ",
+      "signature_prop": "កាបូបស្មា",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "shopper",
+    "role": "Tired shopper",
+    "age": "adult woman",
+    "costume": "orange cloche, blue dress with dots",
+    "shape": "round",
+    "code": "code/engine/chars/charparts.ts → LOOKS['shopper'], SHAPES['shopper']",
+    "khmer_adaptation": {
+      "role": "អ្នកទិញឥវ៉ាន់",
+      "everyday_costume": "អាវសាមញ្ញ និងសំពត់/សំពត់ប្រចាំថ្ងៃ",
+      "signature_prop": "ថង់ឬកន្ត្រកប្រើឡើងវិញ",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "shopper2",
+    "role": "Gentleman shopper",
+    "age": "adult man",
+    "costume": "grey fedora, brick-red suit, mustache",
+    "shape": "squarish",
+    "code": "code/engine/chars/charparts.ts → LOOKS['shopper2'], SHAPES['shopper2']",
+    "khmer_adaptation": {
+      "role": "បុរសទៅផ្សារ",
+      "everyday_costume": "អាវស្អាត ខោវែង ឬសំពត់បែបប្រចាំថ្ងៃ; រក្សាពុកមាត់",
+      "signature_prop": "កាបូបលុយ និងបញ្ជីទិញ",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "kid",
+    "role": "Kid",
+    "age": "child",
+    "costume": "teal cap, mustard shirt, blue shorts",
+    "shape": "round, big head, small body",
+    "code": "code/engine/chars/charparts.ts → LOOKS['kid'], SHAPES['kid']",
+    "khmer_adaptation": {
+      "role": "កុមារ",
+      "everyday_costume": "ឯកសណ្ឋានសាលាខ្មែរ ឬអាវយឺតនិងខោខ្លីក្រៅម៉ោងសិក្សា",
+      "signature_prop": "កាបូបសាលា ប្រអប់បាយ ឬកង់",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "magee",
+    "role": "Old inventor",
+    "age": "elderly man",
+    "costume": "tan fedora, grey hair, brown suit, glasses, mustache",
+    "shape": "ball head, slight forward lean",
+    "code": "code/engine/chars/charparts.ts → LOOKS['magee'], SHAPES['magee']",
+    "khmer_adaptation": {
+      "role": "ជាងច្នៃប្រឌិតវ័យចាស់",
+      "everyday_costume": "អាវដៃវែងស្រាល ខោ/សំពត់ពណ៌ចាស់ និងក្រមា; រក្សាវ៉ែនតានិងពុកមាត់",
+      "signature_prop": "ឧបករណ៍ធ្វើដោយដៃ",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "preacher",
+    "role": "Stern preacher",
+    "age": "adult man",
+    "costume": "black fedora, black suit, white collar",
+    "shape": "narrow, stiff",
+    "code": "code/engine/chars/charparts.ts → LOOKS['preacher'], SHAPES['preacher']",
+    "khmer_adaptation": {
+      "role": "បុគ្គលមានអំណាច/ចាស់ទុំតឹងរ៉ឹង",
+      "everyday_costume": "អាវពណ៌ចាស់ និងសម្លៀកបំពាក់ស្អាតបែបសាមញ្ញ; កុំកំណត់ជាព្រះសង្ឃដោយស្វ័យប្រវត្តិ",
+      "signature_prop": "សៀវភៅបញ្ជី ឬ clipboard",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "rancher",
+    "role": "Rancher",
+    "age": "adult man",
+    "costume": "wide tan hat, brown vest, blue trousers, mustache",
+    "shape": "wide square jaw",
+    "code": "code/engine/chars/charparts.ts → LOOKS['rancher'], SHAPES['rancher']",
+    "khmer_adaptation": {
+      "role": "កសិករ/អ្នកធ្វើការជនបទ",
+      "everyday_costume": "អាវកសិករ ខោធ្វើការ មួកការពារកម្ដៅ និងក្រមា",
+      "signature_prop": "កន្ត្រក ឬឧបករណ៍កសិកម្ម",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "cop",
+    "role": "Policeman",
+    "age": "adult man",
+    "costume": "navy police cap, navy uniform, gold buttons, mustache",
+    "shape": "square jaw, upright",
+    "code": "code/engine/chars/charparts.ts → LOOKS['cop'], SHAPES['cop']",
+    "khmer_adaptation": {
+      "role": "មន្ត្រីនគរបាល/ចរាចរណ៍",
+      "everyday_costume": "ឯកសណ្ឋានបែបសម័យទំនើប តែត្រូវផ្ទៀងផ្ទាត់មុនប្រើ badge ឬសញ្ញាផ្លូវការ",
+      "signature_prop": "កញ្ចែ និង clipboard",
+      "runtime_status": "implemented_in_original_engine"
+    }
+  },
+  {
+    "id": "nurse",
+    "role": "Nurse",
+    "age": "adult woman",
+    "costume": "white cloche with teal band, white dress, teal trim",
+    "shape": "round egg",
+    "code": "code/engine/chars/charparts.ts → LOOKS['nurse'], SHAPES['nurse']",
+    "khmer_adaptation": {
+      "role": "បុគ្គលិកសុខាភិបាល",
+      "everyday_costume": "ឯកសណ្ឋានពេទ្យទំនើបស្អាត",
+      "signature_prop": "កាបូបពេទ្យ និង stethoscope",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "teacher",
+    "role": "Teacher",
+    "age": "adult woman",
+    "costume": "hair bun, glasses, mustard dress",
+    "shape": "soft round",
+    "code": "code/engine/chars/charparts.ts → LOOKS['teacher'], SHAPES['teacher']",
+    "khmer_adaptation": {
+      "role": "គ្រូបង្រៀន",
+      "everyday_costume": "អាវស្អាត សំពត់ប្រចាំថ្ងៃ វ៉ែនតា និងសក់មូល",
+      "signature_prop": "សៀវភៅ និងដីស",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "banker",
+    "role": "Banker",
+    "age": "adult man",
+    "costume": "black fedora, grey suit, red tie, mustache",
+    "shape": "squarish, leans back",
+    "code": "code/engine/chars/charparts.ts → LOOKS['banker'], SHAPES['banker']",
+    "khmer_adaptation": {
+      "role": "អ្នកគ្រប់គ្រងប្រាក់/អ្នកកត់បញ្ជី",
+      "everyday_costume": "អាវស្អាត ខោវែង និងក្រមាពេលក្រៅការិយាល័យ",
+      "signature_prop": "សៀវភៅបញ្ជី និងម៉ាស៊ីនគិតលេខ",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "oldman",
+    "role": "Old man",
+    "age": "elderly man",
+    "costume": "brown flat cap, white hair, glasses, brown vest",
+    "shape": "soft, leans forward, a bit smaller",
+    "code": "code/engine/chars/charparts.ts → LOOKS['oldman'], SHAPES['oldman']",
+    "khmer_adaptation": {
+      "role": "ចាស់ទុំក្នុងភូមិ",
+      "everyday_costume": "អាវសាមញ្ញ សំពត់ឬខោពណ៌ចាស់ និងក្រមា",
+      "signature_prop": "ដំបងដើរ តែប្រើតែពេលសម",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "paperboy",
+    "role": "Paperboy",
+    "age": "child",
+    "costume": "red cap, cream shirt, grey shorts",
+    "shape": "round, big head",
+    "code": "code/engine/chars/charparts.ts → LOOKS['paperboy'], SHAPES['paperboy']",
+    "khmer_adaptation": {
+      "role": "ក្មេងនាំសារ",
+      "everyday_costume": "អាវសាមញ្ញ ខោខ្លី ឬឯកសណ្ឋានសាលា និងកាបូបតូច",
+      "signature_prop": "កញ្ចប់កាសែត; មួកសុវត្ថិភាពបើជិះកង់",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "mechanic",
+    "role": "Mechanic",
+    "age": "adult man",
+    "costume": "blue cap, blue overalls over cream shirt, big arms",
+    "shape": "wide square jaw",
+    "code": "code/engine/chars/charparts.ts → LOOKS['mechanic'], SHAPES['mechanic']",
+    "khmer_adaptation": {
+      "role": "ជាងជួសជុល",
+      "everyday_costume": "អាវការងារ/coveralls ខោ និងស្បែកជើងបិទជិត; ក្រមាឆ្ងាយពីម៉ាស៊ីន",
+      "signature_prop": "ប្រអប់ឧបករណ៍",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  },
+  {
+    "id": "baker",
+    "role": "Baker",
+    "age": "adult woman",
+    "costume": "wavy hair, pink dress with dots, apron",
+    "shape": "round",
+    "code": "code/engine/chars/charparts.ts → LOOKS['baker'], SHAPES['baker']",
+    "khmer_adaptation": {
+      "role": "អ្នកធ្វើនំ/អ្នកលក់អាហារ",
+      "everyday_costume": "អាវសមរម្យ អាវអៀម និងសក់ចង",
+      "signature_prop": "ថាសនំខ្មែរ",
+      "runtime_status": "library_description_only_requires_runtime_implementation"
+    }
+  }
+]
